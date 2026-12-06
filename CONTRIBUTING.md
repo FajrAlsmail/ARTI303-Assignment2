@@ -10,12 +10,13 @@
 
 ## 2. Git Workflow
 
-- Do not push directly to the main branch.
-- Always pull the latest changes before starting.
-- Work on your assigned feature branch.
+- All team members work on the main branch.
+- Pull the latest changes before starting.
+- Edit only your assigned sections.
+- Coordinate notebook edits to avoid merge conflicts.
 - Use clear and descriptive commit messages.
-- Open a Pull Request when your task is complete.
-- The team leader reviews and merges Pull Requests.
+- Push your changes after completing your task.
+- Notify the team after pushing your changes.
 
 ## 3. Notebook Guidelines
 
